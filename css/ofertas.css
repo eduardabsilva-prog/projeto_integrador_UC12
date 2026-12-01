@@ -251,114 +251,225 @@
 ===================================== */
 
 
+/* =====================================
+   OFERTAS EM DESTAQUE
+===================================== */
+
 .ofertas {
     width: 100%;
-    margin-top: 25px;
+    margin-top: 30px;
+    padding: 0 5% 40px;
 }
 
+/* TÍTULO DA SEÇÃO */
 
 .ofertas h2 {
-    margin-bottom: 12px;
-    font-size: 18px;
-    font-weight: 500;
-    color: #17213d;
+    margin-bottom: 8px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #252653;
 }
 
+/* SUBTÍTULO (caso exista no HTML) */
+
+.ofertas .subtitulo {
+    margin-bottom: 25px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* GRID DOS PRODUTOS */
 
 .lista-produtos {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 15px;
+    gap: 22px;
+
     width: 100%;
 }
 
+/* CARD INDIVIDUAL */
 
 .produto {
-    width: 80%;
-    min-width: 100px;
-    height: 100%;
-    min-height: 330px;
-    padding: 12px;
+    width: 100%;
+    min-width: 0;
+    min-height: 300px;
+
+    padding: 18px 14px;
+
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
+
     background-color: #fff;
-    border-radius: 15px;
+
+    border: 1px solid #d9dfe8;
+    border-radius: 16px;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+
     transition: 0.3s;
-    border: 1px solid #d9d9d9;
-    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
-
-
 }
 
+/* ÁREA DA IMAGEM
+   (vamos ativar quando adicionarmos as imagens) */
 
 .produto img {
-    width: 100%;
-    height: 150px;
-    object-fit: contain;
-    margin-bottom: 5px;
-    border-radius: 15px;
+    display: none;
 }
 
+/* NOME DO PRODUTO */
 
 .produto p {
     width: 100%;
-    font-size: 17px;
+
+    font-size: 15px;
     line-height: 1.4;
+
     color: #17213d;
     font-weight: bold;
-    margin-top: 5px;
-    margin-left: 0;
+
+    margin: 15px 0 8px;
     text-align: center;
 }
 
+/* PREÇO ATUAL */
 
 .produto .preco {
     width: 100%;
+
     color: #172B4D;
-    font-size: 19px;
+    font-size: 20px;
     font-weight: bold;
+
     text-align: center;
 }
 
+/* PREÇO ANTIGO */
 
 .produto .preco-antigo {
     width: 100%;
-    color: red;
-    font-size: 15px;
+
+    color: #c65a43;
+    font-size: 14px;
+
     text-decoration: line-through;
     text-align: center;
-    margin-top: 4px;
+
+    margin-top: 5px;
 }
 
+/* BOTÃO COMPRAR */
 
 .btn-comprar {
     display: inline-block;
+
     background-color: #172B4D;
     color: white;
+
     text-decoration: none;
-    padding: 5px 20px;
+
+    padding: 9px 22px;
+
     border-radius: 10px;
+
     font-size: 12px;
     font-weight: bold;
     text-align: center;
+
     transition: 0.3s;
-    align-items: center;
-    margin-top: 20px;
-    margin-left: 50px;
+
+    margin-top: auto;
+    align-self: center;
 }
 
+/* EFEITO DO BOTÃO */
 
 .btn-comprar:hover {
     background-color: #294B7A;
-    transform: scale(1.05);
+    transform: scale(1.04);
 }
 
+/* EFEITO DO CARD */
 
 .produto:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(23, 33, 61, 0.12);
+    transform: translateY(-4px);
+
+    box-shadow: 0 6px 16px rgba(23, 33, 61, 0.12);
 }
+
+
+/* =====================================
+   RESPONSIVIDADE DOS PRODUTOS
+===================================== */
+
+/* TELAS MENORES */
+
+@media (max-width: 1200px) {
+
+    .lista-produtos {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    .lista-produtos {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .ofertas {
+        padding: 0 4% 30px;
+    }
+
+    .lista-produtos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .produto {
+        min-height: 260px;
+        padding: 14px 10px;
+    }
+
+    .produto p {
+        font-size: 14px;
+    }
+
+    .produto .preco {
+        font-size: 18px;
+    }
+
+    .btn-comprar {
+        padding: 8px 16px;
+        font-size: 11px;
+    }
+
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 380px) {
+
+    .lista-produtos {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+
 /* ==========================================
    CATEGORIAS DE PRODUTOS
 ========================================== */
@@ -374,12 +485,16 @@
 
 .lista-categorias {
     display: flex;
-    align-items: center;
-    justify-content: center;
+    align-items: flex-start;
+    justify-content: space-between;
 
-    gap: 45px;
+    gap: 20px;
     flex-wrap: wrap;
+
+    max-width: 1100px;
+    margin: 0 auto;
 }
+
 
 
 /* CATEGORIA INDIVIDUAL */
@@ -420,6 +535,10 @@
     font-size: 27px;
 
     transition: 0.3s;
+}
+
+.categoria-item {
+    color: #252653;
 }
 
 
@@ -490,4 +609,25 @@
         max-width: 80px;
     }
 
+}
+
+/* ==========================================
+   TÍTULO DA PÁGINA DE OFERTAS
+========================================== */
+
+.titulo-ofertas {
+    width: 90%;
+    margin: 35px auto 25px;
+}
+
+.texto-ofertas h1 {
+    color: #252653;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.texto-ofertas p {
+    color: #777F90;
+    font-size: 15px;
 }

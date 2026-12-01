@@ -1,0 +1,66 @@
+/* ==========================================
+   OFERTAS - ORGANIZAÇÃO DOS PRODUTOS
+========================================== */
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+
+    margin-top: 25px;
+}
+
+/* CARD DO PRODUTO */
+.produto {
+    background-color: #FFFFFF;
+
+    border: 1px solid #E1E5ED;
+    border-radius: 16px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    box-shadow: 0 4px 12px rgba(20, 30, 60, 0.06);
+
+    transition: 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.produto:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 18px rgba(20, 30, 60, 0.10);
+}
+
+/* ESCONDE AS IMAGENS TEMPORARIAMENTE */
+.produto img {
+    display: none;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+
+    .lista-produtos {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+
+    .lista-produtos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .produto {
+        padding: 15px;
+    }
+
+}
