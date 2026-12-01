@@ -109,7 +109,7 @@ img {
 
 
 /* =====================================
-   CABEÇALHO
+   CABEÇALHO (barra de pesquisa, perfil, notificações, carrinho)
 ===================================== */
 
 .topo {
@@ -136,25 +136,41 @@ img {
     outline: none;
     background-color: #D9D9D9;
     color: #17213d;
+    margin-top: 5px;
 }
 
 .barra-pesquisa input:focus {
     border-color: #70c957;
 }
 
+
 .acoes-topo {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 20px;
     flex-shrink: 0;
 }
 
-.icone-topo img {
-    width: 25px;
-    height: 25px;
-    object-fit: contain;
-    transition: 0.3s;
+.icone-topo {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
+
+.icone-topo img,
+#fotoPerfilTopo {
+    width: 35px !important;
+    height: 35px !important;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+#fotoPerfilTopo {
+    object-fit: cover;
+}
+
 
 .icone-topo:hover img {
     transform: scale(1.1);
@@ -163,15 +179,20 @@ img {
 .usuario {
     display: flex;
     flex-direction: column;
-    font-size: 11px;
+    font-size: 16px;
     white-space: nowrap;
 }
 
-.usuario small {
-    color: #d4a900;
-    font-size: 9px;
+.usuario span {
+    font-size: 16px;
+    font-weight: 500;
+    color: #17213d;
 }
 
+#nomeUsuarioTopo {
+    font-size: 15px;
+    font-weight: 460;
+}
 
 /* =====================================
    BANNER E CARDS
@@ -216,85 +237,44 @@ min-width: 0;
 ===================================== */
 
 
-/* =====================================
-   CARD E ATALHOS
-===================================== */
-
-.area-principal {
-    width: 100%;
-    min-width: 0;
-}
-
-
-
-/* ÁREA QUE POSICIONA O CARD E OS ATALHOS */
-.area-atalhos {
+.container-atalhos {
     position: relative;
-    width: 100%;
-    height: 130px;
-    margin-top: 20px;
+    width: 76%;
+    height: 85px;
+    margin-left: 50px;
 }
 
 
-.area-atalhos {
-    position: relative;
-    width: 100%;
-    height: 130px;
-    margin-top: 20px;
-}
-
-/* CARD: TAMANHO LIVRE */
-.card-atalhos {
-    position: absolute;
-    top: 0;
-    left: 0;
-
-    width: 100%;
-    height: 110px;
-
-    background: white;
-    border-radius: 15px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
-}
-
-/* ATALHOS: POSIÇÃO INDEPENDENTE */
-.atalhos {
-    position: absolute;
-    top: 30px;
-    left: 20px;
-
-    display: flex;
-    align-items: center;
-    gap: 20px;
-
-}
-
-/* CADA LINK */
 .atalho {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: 50px;
-    height: 50px;
-    padding: 5px;
-    border-radius: 10px;
-    text-decoration: none;
-    color: #17213d;
+    width: 30%;
+    background: transparent !important;
 }
 
-.atalho img {
-    width: 35px;
-    height: 35px;
+
+.icone-atalho {
+    width: 50px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icone-atalho img {
+    width: 40px;
+    height: 40px;
     object-fit: contain;
 }
 
-.atalho p {
-    font-size: 12px;
-    margin: 0;
+.atalho span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #17213d;
 }
-
-
 
 
 /* =====================================
@@ -311,20 +291,23 @@ min-width: 0;
 
 .card-secundario {
     width: 100%;
-    min-height: 155px;
-    padding: 15px;
+    height: 150px;
+    padding: 20px;
     background-color: #e5e5e5;
     border: 1px solid #d5d5d5;
     border-radius: 16px;
     box-shadow: 0 3px 10px rgba(23, 33, 61, 0.08);
+    box-sizing: border-box;
+    margin-top: 25px;
 }
 
 /* CARD DE CAIXAS DISPONÍVEIS */
 
 .card-secundario {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    width: 100%;
+    min-height: 250px;
+    box-sizing: border-box;
+    padding: 20px;
 }
 
 .numero-caixas {
@@ -534,25 +517,50 @@ min-width: 0;
 
 
 
+
 /* =====================================
-   TABLETS
+   RESPONSIVIDADE - COMPUTADORES MENORES
 ===================================== */
 
-@media (min-width: 601px) and (max-width: 1024px) {
+@media (max-width: 1200px) {
+
+    .conteudo {
+        padding: 20px;
+    }
+
+    .dashboard {
+        gap: 15px;
+    }
+
+    .card-secundario {
+        height: auto;
+        min-height: 200px;
+    }
+
+    .lista-produtos {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .produto {
+        width: 100%;
+    }
+
+    .btn-comprar {
+        margin-left: 0;
+        align-self: center;
+    }
+}
+
+
+/* =====================================
+   RESPONSIVIDADE - TABLETS
+===================================== */
+
+@media (min-width: 751px) and (max-width: 1024px) {
 
     .barra-lateral {
         width: 160px;
-        padding: 18px 9px;
-    }
-
-    .logo img {
-        max-width: 140px;
-    }
-
-    .item {
-        gap: 8px;
-        padding: 11px 8px;
-        font-size: 12px;
     }
 
     .conteudo {
@@ -566,7 +574,7 @@ min-width: 0;
     }
 
     .barra-pesquisa {
-        flex: 1 1 220px;
+        flex: 1 1 250px;
     }
 
     .acoes-topo {
@@ -574,8 +582,8 @@ min-width: 0;
     }
 
     .dashboard {
-        grid-template-columns: minmax(0, 1.3fr) minmax(160px, 1fr);
-        gap: 12px;
+        grid-template-columns: minmax(0, 1.3fr) minmax(190px, 1fr);
+        gap: 15px;
     }
 
     .banner {
@@ -583,23 +591,38 @@ min-width: 0;
         aspect-ratio: 2 / 1;
     }
 
+    .container-atalhos {
+        width: 90%;
+        margin-left: 10px;
+    }
+
     .card-secundario {
-        padding: 12px;
-        min-height: 110px;
+        min-height: 190px;
+        height: auto;
+        padding: 15px;
+    }
+
+    .card-secundario h3 {
+        font-size: 17px;
+    }
+
+    .numero-caixas span {
+        font-size: 40px;
+    }
+
+    .card-secundario .lotacao {
+        font-size: 34px;
     }
 
     .lista-produtos {
-        grid-template-columns: repeat(5, minmax(0, 1fr));
-        gap: 8px;
-    }
-
-    .produto {
-        padding: 7px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
 
 
-/* TABLETS MENORES */
+/* =====================================
+   RESPONSIVIDADE - TABLETS MENORES
+===================================== */
 
 @media (min-width: 601px) and (max-width: 750px) {
 
@@ -610,62 +633,30 @@ min-width: 0;
     .card-secundarios {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .card-secundario {
+        min-height: 190px;
+        height: auto;
     }
 
     .lista-produtos {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .container-atalhos {
+        width: 90%;
+        margin-left: 10px;
     }
 }
 
 
 /* =====================================
-   CELULARES
+   RESPONSIVIDADE - CELULARES
 ===================================== */
 
 @media (max-width: 600px) {
-
-    body {
-        padding-bottom: 80px;
-    }
-
-    .barra-lateral {
-        top: auto;
-        bottom: 0;
-        width: 100%;
-        height: 70px;
-        padding: 5px;
-        flex-direction: row;
-    }
-
-    .logo {
-        display: none;
-    }
-
-    .menu-barralateral {
-        flex-direction: row;
-        justify-content: space-around;
-        align-items: center;
-        gap: 2px;
-    }
-
-    .item {
-        flex: 1;
-        flex-direction: column;
-        justify-content: center;
-        gap: 3px;
-        padding: 5px 1px;
-        font-size: 9px;
-    }
-
-    .item img {
-        width: 19px;
-        height: 19px;
-    }
-
-    .item.ativo {
-        border-left: none;
-        border-bottom: 3px solid #70c957;
-    }
 
     .conteudo {
         margin: 0;
@@ -674,46 +665,92 @@ min-width: 0;
     }
 
     .topo {
-        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: stretch;
         gap: 15px;
     }
 
     .barra-pesquisa {
+        width: 100%;
         max-width: none;
-        flex: 1 1 100%;
     }
 
     .acoes-topo {
         width: 100%;
         justify-content: flex-end;
+        gap: 12px;
+    }
+
+    .usuario {
+        font-size: 13px;
+    }
+
+    .usuario span {
+        font-size: 13px;
     }
 
     .dashboard {
         grid-template-columns: minmax(0, 1fr);
-        gap: 20px;
+        gap: 18px;
+    }
+
+    .card-principal {
+        max-width: 100%;
     }
 
     .banner {
+        width: 100%;
         height: auto;
-        aspect-ratio: 2 / 1;
+        aspect-ratio: 16 / 9;
+    }
+
+    .container-atalhos {
+        width: 100%;
+        margin-left: 0;
+        height: 85px;
     }
 
     .atalhos {
+        width: 100%;
         gap: 5px;
     }
 
-    .atalho img {
-        width: 38px;
-        height: 38px;
+    .atalho {
+        width: 33.33%;
+    }
+
+    .icone-atalho img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .atalho span {
+        font-size: 11px;
     }
 
     .card-secundarios {
         display: flex;
         flex-direction: column;
+        gap: 12px;
     }
 
     .card-secundario {
-        min-height: 100px;
+        width: 100%;
+        height: auto;
+        min-height: 180px;
+        padding: 18px;
+    }
+
+    .card-secundario h3 {
+        font-size: 17px;
+    }
+
+    .numero-caixas span {
+        font-size: 42px;
+    }
+
+    .card-secundario .lotacao {
+        font-size: 35px;
     }
 
     .lista-produtos {
@@ -722,6 +759,97 @@ min-width: 0;
     }
 
     .produto {
-        min-height: 130px;
+        width: 100%;
+        min-width: 0;
+        min-height: 300px;
+        padding: 10px;
+    }
+
+    .produto img {
+        height: 120px;
+    }
+
+    .produto p {
+        font-size: 14px;
+    }
+
+    .produto .preco {
+        font-size: 16px;
+    }
+
+    .btn-comprar {
+        margin-left: 0;
+        align-self: center;
+        padding: 6px 12px;
+        font-size: 11px;
+    }
+}
+
+
+/* =====================================
+   RESPONSIVIDADE - CELULARES PEQUENOS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .conteudo {
+        padding: 10px;
+    }
+
+    .acoes-topo {
+        gap: 7px;
+    }
+
+    .icone-topo {
+        width: 34px;
+        height: 34px;
+    }
+
+    .icone-topo img,
+    #fotoPerfilTopo {
+        width: 30px !important;
+        height: 30px !important;
+    }
+
+    .card-secundario {
+        min-height: 160px;
+        padding: 12px;
+    }
+
+    .card-secundario h3 {
+        font-size: 15px;
+    }
+
+    .numero-caixas span {
+        font-size: 36px;
+    }
+
+    .lista-produtos {
+        gap: 8px;
+    }
+
+    .produto {
+        padding: 7px;
+    }
+
+    .produto img {
+        height: 100px;
+    }
+
+    .produto p {
+        font-size: 12px;
+    }
+
+    .produto .preco {
+        font-size: 14px;
+    }
+
+    .btn-comprar {
+        font-size: 10px;
+        padding: 5px 8px;
+    }
+
+    .item {
+        font-size: 8px;
     }
 }

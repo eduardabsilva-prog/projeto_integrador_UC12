@@ -54,6 +54,36 @@ if (inputFoto) {
         leitor.readAsDataURL(arquivo);
     });
 }
+// =================================
+// DADOS DO PERFIL (NOME, TELEFONE, E-MAIL, ENDEREÇO)
+// =================================
+
+// =================================
+// DADOS DO PERFIL (TODOS INICIAM VAZIOS)
+// =================================
+
+const camposPerfil = [
+    { id: "inputNome", chave: "perfilNome", padrao: "" },
+    { id: "inputTelefone", chave: "perfilTelefone", padrao: "" },
+    { id: "inputEmail", chave: "perfilEmail", padrao: "" },
+    { id: "inputEndereco", chave: "perfilEndereco", padrao: "" }
+];
+
+camposPerfil.forEach(function (campo) {
+    const elemento = document.getElementById(campo.id);
+
+    if (elemento) {
+        // Carrega apenas o que o usuário já salvou antes, ou deixa vazio
+        elemento.value = localStorage.getItem(campo.chave) ?? campo.padrao;
+
+        // Salva automaticamente no navegador conforme o usuário digita
+        elemento.addEventListener("input", function () {
+            localStorage.setItem(campo.chave, this.value);
+        });
+    }
+});
+
+
 
 // =================================
 // NOME DO USUÁRIO - JAVASCRIPT
