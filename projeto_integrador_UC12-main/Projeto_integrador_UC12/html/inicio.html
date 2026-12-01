@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Página inicial - CompraFácil</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/inicio.css">
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+    <!-- BARRA LATERAL -->
+    <aside class="barra-lateral">
+
+        <div class="logo">
+            <img src="../img/unnamed.png" alt="Logo CompraFácil">
+        </div>
+
+        <nav class="menu-barralateral">
+
+            <a href="inicio.html" class="item ativo">
+                <img src="../img/home.png" alt="">
+                <p>Início</p>
+            </a>
+
+            <a href="cashback.html" class="item">
+                <img src="../img/cashback.png" alt="">
+                <p>Cashback</p>
+            </a>
+
+            <a href="notinhas.html" class="item">
+                <img src="../img/notinha.png" alt="">
+                <p>Notinhas</p>
+            </a>
+
+            <a href="perfil.html" class="item">
+                <img src="../img/perfil.png" alt="">
+                <p>Perfil</p>
+            </a>
+
+            <a href="configuracoes.html" class="item">
+                <img src="../img/ajustes.png" alt="">
+                <p>Configurações</p>
+            </a>
+
+            <a href="ajuda.html" class="item">
+                <img src="../img/ajuda.png" alt="">
+                <p>Ajuda</p>
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo">
+
+
+        <!-- CABEÇALHO -->
+        <header class="topo">
+
+            <!-- PESQUISA -->
+            <div class="barra-pesquisa">
+
+                <input
+                    type="text"
+                    id="buscaProdutos"
+                    placeholder="Buscar produtos..."
+                >
+
+            </div>
+
+
+            <!-- AÇÕES DO TOPO -->
+            <div class="acoes-topo">
+
+                <a href="#" class="icone-topo">
+                    <img src="../img/shopping_cart_35dp_172B4D_FILL0_wght400_GRAD0_opsz40.png"
+                    alt="Carrinho">
+                </a>
+
+                <a href="perfil.html" class="icone-topo">
+                    <img
+                        id="fotoPerfilTopo"
+                        src="../img/account_circle_35dp_172B4D_FILL0_wght400_GRAD0_opsz40 (1).png"
+                        alt="Foto de perfil"
+                    >
+                </a>
+
+                <div class="usuario">
+
+                    <span>
+                        Olá, <span id="nomeUsuarioTopo">Luiza</span>
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- DASHBOARD -->
+        <section class="dashboard">
+
+
+            <!-- COLUNA ESQUERDA -->
+            <div class="area-esquerda">
+
+
+                <!-- BANNER PRINCIPAL -->
+                <div class="card-principal">
+
+                    <img
+                        src="../img/image 1.png"
+                        alt="Ofertas da semana"
+                    >
+
+                </div>
+
+
+                <!-- CONTAINER DOS ATALHOS -->
+                <div class="container-atalhos">
+
+
+                    <!-- CARD DE FUNDO -->
+                    <div class="card-atalhos"></div>
+
+
+                    <!-- ATALHOS INDEPENDENTES -->
+                    <div class="atalhos">
+
+
+                        <!-- NOTINHAS -->
+                        <a href="notinhas.html" class="atalho">
+
+                            <div class="icone-atalho">
+
+                                <img
+                                    src="../img/notinha.escurog.png"
+                                    alt="Notinhas"
+                                >
+
+                            </div>
+
+                            <span>Notinhas</span>
+
+                        </a>
+
+
+                        <!-- CASHBACK -->
+                        <a href="cashback.html" class="atalho">
+
+                            <div class="icone-atalho">
+
+                                <img
+                                    src="../img/cashback.escurog.png"
+                                    alt="Cashback"
+                                >
+
+                            </div>
+
+                            <span>Cashback</span>
+
+                        </a>
+
+
+                        <!-- PERFIL -->
+                        <a href="perfil.html" class="atalho">
+
+                            <div class="icone-atalho">
+
+                                <img
+                                    src="../img/perfil.escurog.png"
+                                    alt="Perfil"
+                                >
+
+                            </div>
+
+                            <span>Perfil</span>
+
+                        </a>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- COLUNA DIREITA -->
+            <div class="card-secundarios">
+
+
+                <!-- CARD DE CAIXAS -->
+                <div class="card-secundario">
+
+                    <h3>Caixas disponíveis em tempo real</h3>
+
+                    <div class="numero-caixas">
+
+                        <span>12</span>
+
+                        <p>caixas abertos</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD DE LOTAÇÃO -->
+                <div class="card-secundario">
+
+                    <h3>Lotação da loja</h3>
+
+                    <p class="lotacao">
+                        Moderado
+                    </p>
+
+                    <p class="porcentagem">
+                        57% de lotação
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- OFERTAS EM DESTAQUE -->
+        <section class="ofertas">
+
+            <h2>Ofertas em destaque</h2>
+
+
+            <div class="lista-produtos">
+
+
+                <!-- PRODUTO 1 -->
+                <article class="produto">
+
+                    <img src="../img/nescau.webp" alt="Achocolatado Nescau">
+
+                    <p>Achocolatado em pó</p>
+
+                    <span class="preco">R$ 8,61</span>
+
+                    <span class="preco-antigo">R$ 12,49</span>
+
+                    <p class="descricao">
+                        Produto de excelente qualidade, ideal para o seu dia a dia...
+                    </p>
+
+                    <a href="descricao-produto.html" class="ler-mais">
+                        Ler mais
+                    </a>
+
+                    <a href="#" class="btn-comprar">
+                        Comprar agora
+                    </a>
+
+                </article>
+
+
+
+                <!-- PRODUTO 2 -->
+                <article class="produto">
+
+                    <img src="../img/arroz.jpg" alt="Arroz Sepé">
+
+                    <p>Arroz Sepé</p>
+
+                    <span class="preco">R$ 16,70</span>
+
+                    <span class="preco-antigo">R$ 21,98</span>
+
+                    <p class="descricao">
+                        Produto de excelente qualidade, ideal para o seu dia a dia...
+                    </p>
+
+                    <a href="descricao-produto.html" class="ler-mais">
+                        Ler mais
+                    </a>
+
+                    <a href="#" class="btn-comprar">
+                        Comprar agora
+                    </a>
+
+                </article>
+
+
+
+                <!-- PRODUTO 3 -->
+                <article class="produto">
+
+                    <img src="../img/fralda.webp" alt="Fralda Huggies">
+
+                    <p>Fralda Huggies</p>
+
+                    <span class="preco">R$ 48,99</span>
+
+                    <span class="preco-antigo">R$ 56,90</span>
+
+                    <p class="descricao">
+                        Produto de excelente qualidade, ideal para o seu dia a dia...
+                    </p>
+
+                    <a href="descricao-produto.html" class="ler-mais">
+                        Ler mais
+                    </a>
+
+                    <a href="#" class="btn-comprar">
+                        Comprar agora
+                    </a>
+
+                </article>
+
+
+
+                <!-- PRODUTO 4 -->
+                <article class="produto">
+
+                    <img src="../img/cafe.jpg" alt="Pó de café">
+
+                    <p>Pó de Café</p>
+
+                    <span class="preco">R$ 16,50</span>
+
+                    <span class="preco-antigo">R$ 19,98</span>
+
+                    <p class="descricao">
+                        Produto de excelente qualidade, ideal para o seu dia a dia...
+                    </p>
+
+                    <a href="descricao-produto.html" class="ler-mais">
+                        Ler mais
+                    </a>
+
+                    <a href="#" class="btn-comprar">
+                        Comprar agora
+                    </a>
+
+                </article>
+
+
+
+                <!-- PRODUTO 5 -->
+                <article class="produto">
+
+                    <img src="../img/acquissima.png" alt="Água mineral">
+
+                    <p>Água Mineral</p>
+
+                    <span class="preco">R$ 20,58</span>
+
+                    <span class="preco-antigo">R$ 25,73</span>
+
+                    <p class="descricao">
+                        Produto de excelente qualidade, ideal para o seu dia a dia...
+                    </p>
+
+                    <a href="descricao-produto.html" class="ler-mais">
+                        Ler mais
+                    </a>
+
+                    <a href="#" class="btn-comprar">
+                        Comprar agora
+                    </a>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

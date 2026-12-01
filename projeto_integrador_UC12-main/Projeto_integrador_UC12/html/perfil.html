@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/perfil.css"
+</head>
+
+<body>
+
+    <!-- BARRA LATERAL -->
+    <aside class="barra-lateral">
+
+        <div class="logo">
+            <img src="../img/unnamed.png" alt="Logo CompraFácil">
+        </div>
+
+        <nav class="menu-barralateral">
+
+            <a href="inicio.html" class="item ativo">
+                <img src="../img/home.png" alt="">
+                <p>Início</p>
+            </a>
+
+            <a href="cashback.html" class="item">
+                <img src="../img/cashback.png" alt="">
+                <p>Cashback</p>
+            </a>
+
+            <a href="notinhas.html" class="item">
+                <img src="../img/notinha.png" alt="">
+                <p>Notinhas</p>
+            </a>
+
+            <a href="perfil.html" class="item">
+                <img src="../img/perfil.png" alt="">
+                <p>Perfil</p>
+            </a>
+
+            <a href="configuracoes.html" class="item">
+                <img src="../img/ajustes.png" alt="">
+                <p>Configurações</p>
+            </a>
+
+            <a href="ajuda.html" class="item">
+                <img src="../img/ajuda.png" alt="">
+                <p>Ajuda</p>
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- CONTEÚDO DA PÁGINA DE PERFIL -->
+    <main class="pagina-perfil">
+
+        <!-- CARD COM AS INFORMAÇÕES DO USUÁRIO -->
+        <section class="card-informacoes">
+
+            <!-- DADOS DO USUÁRIO -->
+            <div class="dados-usuario">
+
+                <img id="previewFoto" src="../img/perfil.escurog.png" alt="Foto de perfil">
+
+                <!-- NOME EDITÁVEL -->
+                <input
+                    type="text"
+                    id="inputNome"
+                    placeholder="Digite seu nome"
+                >
+
+                <!-- TELEFONE EDITÁVEL -->
+                <input
+                    type="tel"
+                    id="inputTelefone"
+                    placeholder="Digite seu telefone"
+                >
+
+                <!-- E-MAIL EDITÁVEL -->
+                <input
+                    type="email"
+                    id="inputEmail"
+                    placeholder="Digite seu e-mail"
+                >
+
+                <h2>Plano <span>Gold</span></h2>
+
+            </div>
+
+            <!-- ENDEREÇO EDITÁVEL -->
+            <div class="endereco-container">
+                <label for="inputEndereco">Endereço para entregas:</label>
+                <input
+                    type="text"
+                    id="inputEndereco"
+                    placeholder="Digite seu endereço"
+                >
+            </div>
+
+        </section>
+
+        <!-- CARD DE ATALHOS -->
+        <section class="card-atalhos">
+
+            <a href="notinhas.html">Notinhas</a>
+
+            <a href="cashback.html">Cashback</a>
+
+            <a href="#">Favoritos</a>
+
+            <a href="ajuda.html">ⓘ Suporte</a>
+
+        </section>
+
+    </main>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
